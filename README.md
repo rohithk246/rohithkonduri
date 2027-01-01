@@ -1,19 +1,77 @@
 # Rohith Konduri
 
-A single page portfolio. It shows how I run AI agents like a system: seven projects, the numbers, the rules I set for the agents, and what broke along the way.
+**I run AI agents like a system.** This is my portfolio: seven projects I built with AI agents, with the results, my decisions and what broke.
 
-Open `index.html` in any modern browser. There is no build step and no install. Keep the `assets` folder next to it.
+### [Open the live site](https://rohithk246.github.io/rohithkonduri/)
 
-- Click a planet to open its project.
-- Drag to look around. Scroll or pinch to zoom.
-- Press the sound button to turn on the generated space sound. With sound on, run your mouse along an orbit or over the letters to play them. Scrolling a page plays soft notes too.
+[![A small solar system where every planet is one of my projects](assets/share.jpg)](https://rohithk246.github.io/rohithkonduri/)
 
-Files
+## Short on time?
 
-- `index.html` has the page, the 3D engine and the sound.
-- `assets/maps` has the planet maps. They are small scripts, so the page also works when you open it straight from a folder.
-- `_headers` tells Cloudflare to cache the assets for 7 days. If you change an asset, give it a new name.
+| You want to see | Open |
+|---|---|
+| All seven projects and results on one page | [Summary](https://rohithk246.github.io/rohithkonduri/#summary) |
+| My strongest project, a live fleet tracking product | [Rathrack](https://rohithk246.github.io/rohithkonduri/#rathrack) |
+| The rules I set for AI agents | [My rules for AI](https://rohithk246.github.io/rohithkonduri/#rules) |
+| How to reach me | [Contact](https://rohithk246.github.io/rohithkonduri/#contact) |
 
-Contact: rohithk246@gmail.com · LinkedIn: linkedin.com/in/rohith-konduri-265a02156
+## The projects
 
-Planet maps: Solar System Scope textures based on NASA data, licensed CC BY 4.0. Map screenshots use OpenStreetMap data.
+| Project | What it is | Result |
+|---|---|---|
+| [Rathrack](https://rohithk246.github.io/rohithkonduri/#rathrack) | Fleet tracking platform | Live product. 250+ hours saved |
+| [Gmail system](https://rohithk246.github.io/rohithkonduri/#gmail) | Inbox cleanup and daily care | 62,846 mails down to 4,424 |
+| [Abhi Ruchulu](https://rohithk246.github.io/rohithkonduri/#abhi) | Andhra tiffin hotel | Poster, menu and one app to run it |
+| [AI photo enhancer](https://rohithk246.github.io/rohithkonduri/#photos) | Better photos for hotels and PGs | ₹5,000 to ₹10,000 per job |
+| [Job application system](https://rohithk246.github.io/rohithkonduri/#jobs) | Finds and filters jobs for me | Good roles first. Noise removed |
+| [Dream Life](https://rohithk246.github.io/rohithkonduri/#dreamlife) | My daily operating system | Study, workout and health in one place |
+| [Lead calling](https://rohithk246.github.io/rohithkonduri/#leads) | A clean call list | 504 leads, 287 ready to call |
+
+## How to use the site
+
+- **Open a project:** click a planet, or pick a name from the list at the bottom.
+- **Read it:** each project has short tabs for the overview, a demo, the numbers, what the agents did, my decisions and what broke or could break.
+- **Look around:** drag to turn the view. Scroll or pinch to zoom.
+- **Skip a trip:** click anywhere, or press Esc.
+- **Turn on sound:** then run your mouse along an orbit or over the letters to play them.
+- **Prefer plain pages?** Press **Simple view**. It has the same content without the 3D.
+
+## Live links
+
+The same site runs in three places. If one does not open, use another.
+
+| Host | Link |
+|---|---|
+| GitHub Pages (main) | https://rohithk246.github.io/rohithkonduri/ |
+| Netlify | https://rohithkonduri.netlify.app/ |
+| Cloudflare | https://rohithkonduri.rohithk246.workers.dev/ |
+
+## Run it on your computer
+
+There is nothing to install and no build step.
+
+1. [Download the ZIP](https://github.com/rohithk246/rohithkonduri/archive/refs/heads/main.zip) and unzip it, or clone the repository:
+
+   ```bash
+   git clone https://github.com/rohithk246/rohithkonduri.git
+   ```
+
+2. Open `index.html` in a modern browser. Keep the `assets` folder next to it.
+
+## How it is built
+
+Plain HTML, CSS and JavaScript, with no framework or library. The 3D scene is hand-written WebGL, and all sound is generated live in the browser.
+
+| File | What it holds |
+|---|---|
+| `index.html` | The pages, the 3D engine and the sound |
+| `assets/` | Images, the font and the planet maps |
+| `_headers` | Cache rules for Netlify and Cloudflare. Assets are cached for 7 days, so give a changed asset a new name |
+
+## Contact
+
+[Email](mailto:rohithk246@gmail.com) · [LinkedIn](https://linkedin.com/in/rohith-konduri-265a02156) · [Instagram](https://www.instagram.com/rohith_konduri_/)
+
+## Credits
+
+Planet maps by [Solar System Scope](https://www.solarsystemscope.com/textures/), based on NASA data, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), resized and coloured. Map screenshots use data by OpenStreetMap contributors.
