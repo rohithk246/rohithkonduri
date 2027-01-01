@@ -22,7 +22,7 @@
 | [Rathrack](https://rohithk246.github.io/rohithkonduri/#rathrack) | Fleet tracking platform | Live product. 250+ hours saved |
 | [Gmail system](https://rohithk246.github.io/rohithkonduri/#gmail) | Inbox cleanup and daily care | 62,846 mails down to 4,424 |
 | [Abhi Ruchulu](https://rohithk246.github.io/rohithkonduri/#abhi) | Andhra tiffin hotel | Poster, menu and one app to run it |
-| [AI photo enhancer](https://rohithk246.github.io/rohithkonduri/#photos) | Better photos for hotels and PGs | ₹5,000 to ₹10,000 per job |
+| [Photo enhancer and 3D tour](https://rohithk246.github.io/rohithkonduri/photos/) | Better photos and 3D tours for hotels and PGs | ₹10,000 per job, one time |
 | [Job application system](https://rohithk246.github.io/rohithkonduri/#jobs) | Finds and filters jobs for me | Good roles first. Noise removed |
 | [Dream Life](https://rohithk246.github.io/rohithkonduri/#dreamlife) | My daily operating system | Study, workout and health in one place |
 | [Lead calling](https://rohithk246.github.io/rohithkonduri/#leads) | A clean call list | 504 leads, 287 ready to call |
@@ -66,6 +66,7 @@ Plain HTML, CSS and JavaScript, with no framework or library. The 3D scene is ha
 |---|---|
 | `index.html` | The pages, the 3D engine and the sound |
 | `assets/` | Images, the font and the planet maps |
+| `photos/` | Short link for hotel owners, with its own WhatsApp preview |
 | `_headers` | Cache rules for Netlify and Cloudflare. Assets are cached for 7 days, so give a changed asset a new name |
 
 ## Contact
