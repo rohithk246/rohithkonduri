@@ -2,7 +2,7 @@
 
 **I run AI agents like a system.** This is my portfolio: seven projects I built with AI agents, with the results, my decisions and what broke.
 
-### [Open the live site](https://rohithk246.github.io/rohithkonduri/)
+### [Open the live site](https://rohithk246.github.io/rohithkonduri/) ([backup links](#live-links "Jump to Live links"))
 
 [![A small solar system where every planet is one of my projects](assets/share.jpg)](https://rohithk246.github.io/rohithkonduri/)
 
